@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartMarket - Supermercado</title>
+    <link rel="stylesheet" href="css/Estilos.css" />
+    <script src="javascript/interactive.js" defer></script>
+  </head>
+
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <div class="logo">Smart<span>Market</span></div>
+        <select class="category-select" aria-label="Categoria">
+          <option>Categorias</option>
+          <option>Frutas y verduras</option>
+          <option>Carnes</option>
+          <option>Lacteos</option>
+          <option>Panaderia</option>
+        </select>
+        <div class="search-bar">
+          <input type="search" placeholder="Buscar producto" aria-label="Buscar producto" />
+          <button type="button" aria-label="Buscar">Buscar</button>
+        </div>
+        <div class="topbar-actions">
+          <a href="#">Usuario</a>
+          <a href="#" id="cart-open">Carrito <span id="cart-count">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <nav aria-label="Navegacion principal">
+      <div class="container">
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Ofertas</a></li>
+          <li><a href="#">Frutas y verduras</a></li>
+          <li><a href="#">Carnes</a></li>
+          <li><a href="#">Lacteos</a></li>
+          <li><a href="#">Bebidas</a></li>
+          <li><a href="#">Hogar</a></li>
+          <li><a href="#">Snacks</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <div class="container">
+        <section class="hero">
+          <div class="hero-text">
+            <h1>COMPRA<br /><span>FRESCO</span></h1>
+            <p>Productos frescos todos los dias, buenos precios y entrega rapida.</p>
+            <div class="btn-row">
+              <button class="btn btn-primary" type="button">Comprar ahora</button>
+              <button class="btn btn-secondary" type="button">Ver ofertas</button>
+            </div>
+          </div>
+          <div class="hero-image" aria-hidden="true"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-header">
+            <h2>Categorias destacadas</h2>
+            <a href="#">Ver todas</a>
+          </div>
+          <div class="categories-grid">
+            <div class="category-card">
+              <div class="icon">Frutas</div>
+              <p>Frutas y verduras</p>
+            </div>
+            <div class="category-card">
+              <div class="icon">Carnes</div>
+              <p>Carnes</p>
+            </div>
+            <div class="category-card">
+              <div class="icon">Lacteos</div>
+              <p>Lacteos</p>
+            </div>
+            <div class="category-card">
+              <div class="icon">Pan</div>
+              <p>Panaderia</p>
+            </div>
+            <div class="category-card">
+              <div class="icon">Limpieza</div>
+              <p>Limpieza</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-header">
+            <h2>Productos destacados</h2>
+            <a href="#">Ver todos</a>
+          </div>
+          <div class="products-grid">
+            <article class="product-card">
+              <div class="product-img">Manzanas</div>
+              <p class="product-name">Manzanas rojas premium</p>
+              <p class="stars">Calificacion: 4/5</p>
+              <p class="product-price">$3.49</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+            <article class="product-card">
+              <div class="product-img">Bananos</div>
+              <p class="product-name">Bananos organicos</p>
+              <p class="stars">Calificacion: 5/5</p>
+              <p class="product-price">$0.79</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+            <article class="product-card">
+              <div class="product-img">Leche</div>
+              <p class="product-name">Leche entera 5L</p>
+              <p class="stars">Calificacion: 4/5</p>
+              <p class="product-price">$5.49</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+            <article class="product-card">
+              <div class="product-img">Huevos</div>
+              <p class="product-name">Huevos frescos 12 unidades</p>
+              <p class="stars">Calificacion: 5/5</p>
+              <p class="product-price">$3.29</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+            <article class="product-card">
+              <div class="product-img">Pan</div>
+              <p class="product-name">Pan integral</p>
+              <p class="stars">Calificacion: 4/5</p>
+              <p class="product-price">$2.49</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+            <article class="product-card">
+              <div class="product-img">Pollo</div>
+              <p class="product-name">Pechuga de pollo fresca</p>
+              <p class="stars">Calificacion: 4/5</p>
+              <p class="product-price">$5.99</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+            <article class="product-card">
+              <div class="product-img">Agua</div>
+              <p class="product-name">Agua purificada 6L</p>
+              <p class="stars">Calificacion: 5/5</p>
+              <p class="product-price">$1.49</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+            <article class="product-card">
+              <div class="product-img">Arroz</div>
+              <p class="product-name">Arroz blanco premium 2kg</p>
+              <p class="stars">Calificacion: 4/5</p>
+              <p class="product-price">$2.89</p>
+              <button class="btn-add" type="button">Agregar</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="deal-banner">
+          <div class="deal-text">
+            <p class="deal-label">Oferta de la semana</p>
+            <h3>Hasta 60% de descuento</h3>
+            <p>Hasta 40% de descuento en frutas, verduras y lacteos</p>
+          </div>
+          <div class="deal-timer">
+            <div class="timer-block">
+              <span class="num">02</span>
+              <span class="unit">HORAS</span>
+            </div>
+            <div class="timer-block">
+              <span class="num">12</span>
+              <span class="unit">MIN</span>
+            </div>
+            <div class="timer-block">
+              <span class="num">55</span>
+              <span class="unit">SEG</span>
+            </div>
+          </div>
+          <div class="deal-icon">Oferta</div>
+        </section>
+
+        <section class="badges">
+          <div class="badge">
+            <span class="badge-icon">Envio</span>
+            <div>
+              <p class="badge-title">Entrega rapida</p>
+              <p class="badge-sub">24h en tu ciudad</p>
+            </div>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">Pago</span>
+            <div>
+              <p class="badge-title">Pagos seguros</p>
+              <p class="badge-sub">Compra protegida</p>
+            </div>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">Cambio</span>
+            <div>
+              <p class="badge-title">Cambios faciles</p>
+              <p class="badge-sub">Politica de 30 dias</p>
+            </div>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">Ayuda</span>
+            <div>
+              <p class="badge-title">Soporte</p>
+              <p class="badge-sub">Siempre para ayudarte</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="promo-grid">
+            <div class="promo-card promo-fruits">
+              <div class="promo-bg">Frutas</div>
+              <div class="promo-content">
+                <h4>Frutas frescas</h4>
+                <p>Frutas seleccionadas con calidad.</p>
+                <button class="btn-shop" type="button">Comprar</button>
+              </div>
+            </div>
+            <div class="promo-card promo-veggies">
+              <div class="promo-bg">Verduras</div>
+              <div class="promo-content">
+                <h4>Verduras frescas</h4>
+                <p>Verduras frescas para tu hogar.</p>
+                <button class="btn-shop" type="button">Comprar</button>
+              </div>
+            </div>
+            <div class="promo-card promo-bakery">
+              <div class="promo-bg">Pan</div>
+              <div class="promo-content">
+                <h4>Panaderia</h4>
+                <p>Pan horneado todos los dias.</p>
+                <button class="btn-shop" type="button">Comprar</button>
+              </div>
+            </div>
+            <div class="promo-card promo-dairy">
+              <div class="promo-bg">Lacteos</div>
+              <div class="promo-content">
+                <h4>Lacteos basicos</h4>
+                <p>Productos lacteos de buena calidad.</p>
+                <button class="btn-shop" type="button">Comprar</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">SmartMarket</div>
+          </div>
+          <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+              <li><a href="#">Frutas y verduras</a></li>
+              <li><a href="#">Carnes</a></li>
+              <li><a href="#">Lacteos</a></li>
+              <li><a href="#">Bebidas</a></li>
+              <li><a href="#">Farmacia</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+              <li><a href="#">Contactanos</a></li>
+              <li><a href="#">Envios y entregas</a></li>
+              <li><a href="#">Devoluciones</a></li>
+              <li><a href="#">Preguntas frecuentes</a></li>
+              <li><a href="#">Rastrear pedido</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Empresa</h4>
+            <ul>
+              <li><a href="#">Sobre nosotros</a></li>
+              <li><a href="#">Nuestras tiendas</a></li>
+              <li><a href="#">Empleos</a></li>
+              <li><a href="#">Privacidad</a></li>
+              <li><a href="#">Terminos y condiciones</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Boletin</h4>
+            <p>Suscribete para recibir ofertas y novedades.</p>
+            <form class="newsletter-form" onsubmit="return false;">
+              <input type="email" placeholder="Tu correo electronico" />
+              <button type="submit">Suscribirme</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
